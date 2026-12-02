@@ -4,8 +4,8 @@
     "display": "hidden"
   },
   "quick-start": "极速体验",
-  "teacher": "教师",
-  "student": "学生",
+  "administrator": "管理员",
   "supervisor": "督导员",
-  "administrator": "管理员"
+  "teacher": "教师",
+  "student": "学生"
 }
