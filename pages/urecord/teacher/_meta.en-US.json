@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "Teacher",
+    "display": "hidden"
+  },
+  "account-management": "Manage personal account",
+  "recording-management": "Class recording management",
+  "ai-analysis": "AI analysis (AI computing server required)",
+  "supervision-tasks": "My classroom-observation tasks"
+}

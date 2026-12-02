@@ -14,6 +14,11 @@
     "type": "page",
     "href": "/uagent/quick-start/quick-start-for-teachers"
   },
+  "urecord": {
+    "title": "uRecord",
+    "type": "page",
+    "href": "/urecord/quick-start/quick-start-for-teachers"
+  },
   "index": {
     "title": "Introduction",
     "type": "page",

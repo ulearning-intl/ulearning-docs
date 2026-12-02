@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "My classroom-observation tasks",
+    "display": "hidden"
+  },
+  "supervision-tasks": "Classroom-observation tasks",
+  "online-observation": "Online observation",
+  "offline-observation": "Offline observation",
+  "view-evaluation-records": "View observation records",
+  "view-evaluated-records": "View evaluations received"
+}

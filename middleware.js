@@ -26,15 +26,20 @@ export function middleware(req, event) {
     locale === "en-US" &&
     /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
 
+  const isEnglishURecordGuide =
+    locale === "en-US" &&
+    /^\/urecord\/(?:quick-start|teacher)(?:\/|$)/.test(pathname);
+
   // Redirect untranslated product guides to Chinese.
   // Keep English access for the translated product sections.
   if (
     locale !== "zh-CN" &&
-    /^\/(ulms|uclass|uagent)(\/|$)/.test(pathname) &&
+    /^\/(ulms|uclass|uagent|urecord)(\/|$)/.test(pathname) &&
     !isUClassStart &&
     !isEnglishUlmsGuide &&
     !isEnglishUClassGuide &&
-    !isEnglishUAgentGuide
+    !isEnglishUAgentGuide &&
+    !isEnglishURecordGuide
   ) {
     const url = req.nextUrl.clone();
     url.locale = "zh-CN";
