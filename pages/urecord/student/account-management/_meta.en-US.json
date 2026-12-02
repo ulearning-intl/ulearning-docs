@@ -1,0 +1,8 @@
+{
+  "index": {
+    "title": "Manage personal account",
+    "display": "hidden"
+  },
+  "registration-and-login": "Log in",
+  "reset-or-change-password": "Change password"
+}

@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "AI classroom evaluation (AI computing server required)",
+    "display": "hidden"
+  },
+  "configure-ai-indicator-library": "Configure the AI indicator library",
+  "manage-ai-evaluation-rubrics": "Manage AI evaluation rubrics",
+  "classroom-behavior-analysis": "Classroom behavior analysis",
+  "ai-classroom-evaluation-report": "AI classroom evaluation reports"
+}

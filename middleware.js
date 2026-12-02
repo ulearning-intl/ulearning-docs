@@ -28,7 +28,7 @@ export function middleware(req, event) {
 
   const isEnglishURecordGuide =
     locale === "en-US" &&
-    /^\/urecord\/(?:quick-start|teacher)(?:\/|$)/.test(pathname);
+    /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
 
   // Redirect untranslated product guides to Chinese.
   // Keep English access for the translated product sections.

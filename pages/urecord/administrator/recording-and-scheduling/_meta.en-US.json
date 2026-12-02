@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "Recording, live session, and schedule management",
+    "display": "hidden"
+  },
+  "recording-plan-management": "Recording plan management",
+  "live-event-management": "Live event management",
+  "manage-courses": "Manage courses",
+  "manage-schedules": "Manage schedules",
+  "classroom-recordings": "Class recordings"
+}

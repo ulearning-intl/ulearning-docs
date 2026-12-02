@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "Platform initialization (basic configuration)",
+    "display": "hidden"
+  },
+  "manage-user-accounts": "User account management",
+  "school-information-settings": "School information settings",
+  "manage-classrooms": "Manage classrooms",
+  "host-parameter-settings": "Host parameter settings",
+  "video-watermark-settings": "Video watermark settings"
+}

@@ -1,0 +1,12 @@
+{
+  "index": {
+    "title": "Admin",
+    "display": "hidden"
+  },
+  "account-management": "Manage personal account",
+  "platform-initialization": "Platform initialization (basic configuration)",
+  "recording-and-scheduling": "Recording, live session, and schedule management",
+  "supervision-task-management": "Classroom-observation task management",
+  "ai-classroom-evaluation": "AI classroom evaluation (AI computing server required)",
+  "operations-monitoring": "Operations monitoring"
+}
