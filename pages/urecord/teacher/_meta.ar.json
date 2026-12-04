@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "المعلم",
+    "display": "hidden"
+  },
+  "account-management": "إدارة الحساب الشخصي",
+  "recording-management": "إدارة تسجيلات الحصص",
+  "ai-analysis": "التحليل الذكي باستخدام الذكاء الاصطناعي (يتطلب خادم حوسبة للذكاء الاصطناعي)",
+  "supervision-tasks": "مهام ملاحظة الحصص للإشراف"
+}

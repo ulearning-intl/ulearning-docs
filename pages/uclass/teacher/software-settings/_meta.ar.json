@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "إعدادات البرنامج",
+    "display": "hidden"
+  },
+  "language-settings": "إعدادات اللغة",
+  "software-information-and-version": "معلومات البرنامج/الإصدار",
+  "multi-screen-interaction-settings": "إعدادات التفاعل متعدد الشاشات",
+  "ai-feature-settings": "إعدادات ميزات الذكاء الاصطناعي",
+  "subject-whiteboard-settings": "إعدادات سبورة المادة الدراسية"
+}

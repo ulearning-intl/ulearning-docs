@@ -1,0 +1,9 @@
+{
+  "index": {
+    "title": "إدارة الحساب الشخصي",
+    "display": "hidden"
+  },
+  "registration-and-login": "تسجيل الدخول",
+  "reset-or-change-password": "تغيير كلمة المرور",
+  "switch-roles": "تبديل الدور"
+}

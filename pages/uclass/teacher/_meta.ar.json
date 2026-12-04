@@ -1,0 +1,12 @@
+{
+  "index": {
+    "title": "المعلم",
+    "display": "hidden"
+  },
+  "software-download-and-account-management": "تنزيل البرنامج وإدارة الحساب",
+  "software-settings": "إعدادات البرنامج",
+  "pre-class-preparation": "التحضير قبل الحصة",
+  "in-class-teaching": "التدريس أثناء الحصة",
+  "post-class-analysis": "التحليل بعد الحصة",
+  "tools": "الأدوات"
+}

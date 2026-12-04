@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "إدارة التسجيل والجلسات المباشرة والجداول الدراسية",
+    "display": "hidden"
+  },
+  "recording-plan-management": "إدارة خطط التسجيل",
+  "live-event-management": "إدارة فعاليات الجلسات المباشرة",
+  "manage-courses": "إدارة المقررات الدراسية",
+  "manage-schedules": "إدارة الجداول الدراسية",
+  "classroom-recordings": "تسجيلات الحصص"
+}

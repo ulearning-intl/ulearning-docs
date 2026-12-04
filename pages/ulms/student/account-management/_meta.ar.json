@@ -1,0 +1,9 @@
+{
+  "index": {
+    "title": "إدارة الحساب",
+    "display": "hidden"
+  },
+  "registration-and-login": "التسجيل وتسجيل الدخول",
+  "reset-or-change-password": "إعادة تعيين كلمة المرور أو تغييرها",
+  "personal-profile": "الملف الشخصي"
+}

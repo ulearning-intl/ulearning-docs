@@ -1,0 +1,12 @@
+{
+  "index": {
+    "title": "المسؤول",
+    "display": "hidden"
+  },
+  "account-management": "إدارة الحساب الشخصي",
+  "platform-initialization": "الإعداد الأولي للمنصة (الإعدادات الأساسية)",
+  "recording-and-scheduling": "إدارة التسجيل والجلسات المباشرة والجداول الدراسية",
+  "supervision-task-management": "إدارة مهام ملاحظة الحصص وتقييمها",
+  "ai-classroom-evaluation": "تقييم الحصص بالذكاء الاصطناعي (يتطلب خادم حوسبة للذكاء الاصطناعي)",
+  "operations-monitoring": "مراقبة التشغيل والصيانة"
+}

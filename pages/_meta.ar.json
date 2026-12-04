@@ -2,7 +2,7 @@
   "ulms": {
     "title": "uLMS",
     "type": "page",
-    "href": "/ulms/overview"
+    "href": "/ulms/quick-start/quick-start-for-teachers"
   },
   "uclass": {
     "title": "uClass",
@@ -13,6 +13,11 @@
     "title": "uAgent",
     "type": "page",
     "href": "/uagent/quick-start/quick-start-for-teachers"
+  },
+  "urecord": {
+    "title": "uRecord",
+    "type": "page",
+    "href": "/urecord/overview"
   },
   "index": {
     "title": "Introduction",

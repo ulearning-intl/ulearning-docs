@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "مهام ملاحظة الحصص للإشراف",
+    "display": "hidden"
+  },
+  "supervision-tasks": "مهام الإشراف وملاحظة الحصص",
+  "online-observation": "الملاحظة عبر الإنترنت",
+  "offline-observation": "الملاحظة الحضورية",
+  "view-evaluation-records": "عرض سجلات ملاحظة الحصص وتقييمها"
+}

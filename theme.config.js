@@ -73,7 +73,7 @@ const themeConfig = {
       }else if(locale === "fr-FR"){
         return { dark: "Sombre", light: "Lumière", system: "Système" };
       }else if(locale === "ar"){
-        return { dark: "مظلم", light: "ضوء .", system: "نظم" };
+        return { dark: "داكن", light: "فاتح", system: "النظام" };
       }
       return {
         light: 'Light',

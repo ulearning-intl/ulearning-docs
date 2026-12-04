@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "الإعداد الأولي للمنصة (الإعدادات الأساسية)",
+    "display": "hidden"
+  },
+  "manage-user-accounts": "إدارة حسابات المستخدمين",
+  "school-information-settings": "إعداد معلومات المؤسسة",
+  "manage-classrooms": "إدارة القاعات الدراسية",
+  "host-parameter-settings": "إعداد معلمات جهاز التسجيل",
+  "video-watermark-settings": "إعداد العلامة المائية للفيديو"
+}

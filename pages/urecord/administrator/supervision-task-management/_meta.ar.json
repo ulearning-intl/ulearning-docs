@@ -1,0 +1,11 @@
+{
+  "index": {
+    "title": "إدارة مهام ملاحظة الحصص وتقييمها",
+    "display": "hidden"
+  },
+  "online-classroom-inspection": "تفقد الحصص عبر الإنترنت",
+  "manage-manual-evaluation-rubrics": "إدارة معايير التقييم اليدوي",
+  "manage-supervision-teams": "إدارة فرق الإشراف",
+  "assign-evaluation-tasks": "توزيع مهام ملاحظة الحصص وتقييمها",
+  "evaluation-data-analysis": "تحليل بيانات التقييم"
+}

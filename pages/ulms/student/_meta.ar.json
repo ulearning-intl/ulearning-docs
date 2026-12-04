@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "الطالب",
+    "display": "hidden"
+  },
+  "account-management": "إدارة الحساب",
+  "pre-class-preparation": "التحضير قبل الحصة",
+  "in-class-learning": "التعلّم أثناء الحصة",
+  "post-class-review": "المراجعة بعد الحصة"
+}

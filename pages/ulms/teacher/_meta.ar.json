@@ -1,0 +1,17 @@
+{
+  "index": {
+    "title": "المعلم",
+    "display": "hidden"
+  },
+  "account-management": "إدارة الحساب",
+  "course-management": "إدارة المقررات الدراسية",
+  "menu-settings": "إعداد القائمة",
+  "course-member-management": "إدارة أعضاء المقرر الدراسي",
+  "course-resource-management": "إدارة موارد المقرر الدراسي",
+  "exam-resource-management": "إدارة موارد الامتحانات",
+  "teaching-schedule-and-settings": "الجدول والإعدادات",
+  "pre-class-preparation": "التحضير قبل الحصة",
+  "in-class-teaching": "التدريس أثناء الحصة",
+  "post-class-work": "العمل بعد الحصة",
+  "view-teaching-data": "عرض بيانات التدريس"
+}

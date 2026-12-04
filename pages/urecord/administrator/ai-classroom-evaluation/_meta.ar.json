@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "تقييم الحصص بالذكاء الاصطناعي (يتطلب خادم حوسبة للذكاء الاصطناعي)",
+    "display": "hidden"
+  },
+  "configure-ai-indicator-library": "إعداد مكتبة مؤشرات الذكاء الاصطناعي",
+  "manage-ai-evaluation-rubrics": "إدارة معايير تقييم الذكاء الاصطناعي",
+  "classroom-behavior-analysis": "تحليل السلوك في الحصة",
+  "ai-classroom-evaluation-report": "تقرير تقييم الحصة بالذكاء الاصطناعي"
+}

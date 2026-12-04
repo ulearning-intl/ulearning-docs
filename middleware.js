@@ -11,35 +11,54 @@ export function middleware(req, event) {
   }
   if (pathname.startsWith("/little-bee/")) return NextResponse.next();
 
-  const isUClassStart =
-    /^\/uclass\/start\/?$/.test(pathname);
+  const isUClassStart = /^\/uclass\/start\/?$/.test(pathname);
 
   const isEnglishUlmsGuide =
     locale === "en-US" &&
+    /^\/ulms\/(?:quick-start|student|teacher)(?:\/|$)/.test(pathname);
+
+  const isArabicUlmsGuide =
+    locale === "ar" &&
     /^\/ulms\/(?:quick-start|student|teacher)(?:\/|$)/.test(pathname);
 
   const isEnglishUClassGuide =
     locale === "en-US" &&
     /^\/uclass\/(?:quick-start|teacher)(?:\/|$)/.test(pathname);
 
+  const isArabicUClassGuide =
+    locale === "ar" &&
+    /^\/uclass\/(?:quick-start|teacher)(?:\/|$)/.test(pathname);
+
   const isEnglishUAgentGuide =
     locale === "en-US" &&
+    /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
+
+  const isArabicUAgentGuide =
+    locale === "ar" &&
     /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
 
   const isEnglishURecordGuide =
     locale === "en-US" &&
     /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
 
+  const isArabicURecordGuide =
+    locale === "ar" &&
+    /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
+
   // Redirect untranslated product guides to Chinese.
-  // Keep English access for the translated product sections.
+  // Keep English and Arabic access for translated product sections.
   if (
     locale !== "zh-CN" &&
     /^\/(ulms|uclass|uagent|urecord)(\/|$)/.test(pathname) &&
     !isUClassStart &&
     !isEnglishUlmsGuide &&
+    !isArabicUlmsGuide &&
     !isEnglishUClassGuide &&
+    !isArabicUClassGuide &&
     !isEnglishUAgentGuide &&
-    !isEnglishURecordGuide
+    !isArabicUAgentGuide &&
+    !isEnglishURecordGuide &&
+    !isArabicURecordGuide
   ) {
     const url = req.nextUrl.clone();
     url.locale = "zh-CN";

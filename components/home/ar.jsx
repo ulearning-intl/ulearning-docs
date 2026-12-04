@@ -95,7 +95,7 @@ export default function HomePage() {
                   الحل الكلي المتكامل للتحول الرقمي ل 
                   التعليم{" "}
                 </p>
-              </div>u
+              </div>
             </div>
 
             <div className="group relative flex gap-x-6 rounded-lg p-4 hover:bg-gray-50">

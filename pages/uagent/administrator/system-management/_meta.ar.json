@@ -1,0 +1,10 @@
+{
+  "index": {
+    "title": "إدارة النظام",
+    "display": "hidden"
+  },
+  "agent-management": "إدارة مساعدي الذكاء الاصطناعي",
+  "knowledge-base-management": "إدارة قاعدة المعرفة",
+  "application-management": "إدارة التطبيقات",
+  "website-management": "إدارة الموقع الإلكتروني"
+}
