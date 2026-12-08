@@ -5,10 +5,9 @@ export default function HomePage() {
     <>
       <div className="container mx-auto px-4 py-8 max-w-5xl">
         <div className="mt-6 mb-16">
-          <h1 className="text-4xl font-bold text-gray-800">وثائق</h1>
+          <h1 className="text-4xl font-bold text-gray-800">الوثائق</h1>
           <p className="text-xl text-gray-600 mt-4">
-            استكشف أدلةنا وأمثلةنا لإطلاق العنان للإمكانات الكاملة ل 
-            التعليم الذكي.
+            استكشف إرشاداتنا وأمثلتنا لإطلاق العنان للإمكانات الكاملة للتعليم الذكي.
           </p>
           <div className="mt-8">
             <a
@@ -30,35 +29,35 @@ export default function HomePage() {
             </h3>
             <ul className="mt-4 text-brand">
               <li className="mt-1 mb-1">
-                <Link href="/ulearning/admin/overview">مُوَظَّف الإدارةِ</Link>
+                <Link href="/ULearning/admin/overview">المسؤول</Link>
               </li>
               <li className="mt-1 mb-1">
-                <Link href="/ulearning/teacher/overview">مدرس</Link>
+                <Link href="/ULearning/teacher/overview">المعلم</Link>
               </li>
               <li className="mt-1 mb-1">
-                <Link href="/ulearning/student/overview">طالب</Link>
+                <Link href="/ULearning/student/overview">الطالب</Link>
               </li>
             </ul>
           </div>
           <div>
             <h3 className="text-xl text-gray-800 font-semibold">
-              الفصل الدراسي الذكي UClass
+              الفصل الدراسي الذكي uClass
             </h3>
             <ul className="mt-4 text-brand">
-              <li className="mt-1 mb-1">مُوَظَّف الإدارةِ</li>
-              <li className="mt-1 mb-1">معلم</li>
-              <li className="mt-1 mb-1">مُتَعَلِّم</li>
+              <li className="mt-1 mb-1">المسؤول</li>
+              <li className="mt-1 mb-1">المعلم</li>
+              <li className="mt-1 mb-1">الطالب</li>
               <li className="mt-1 mb-1">كل المميزات</li>
               <li className="mt-1 mb-1">أفضل ممارسة</li>
             </ul>
           </div>
           <div>
             <h3 className="text-xl text-gray-800 font-semibold">
-              امتحان UTest عبر الإنترنت
+              امتحان uTest عبر الإنترنت
             </h3>
             <ul className="mt-4 text-brand">
               <li className="mt-1 mb-1">
-                <Link href="/utest/teacher">مُعَلِّم</Link>
+                <Link href="/utest/teacher">المعلم</Link>
               </li>
             </ul>
           </div>
@@ -176,7 +175,7 @@ export default function HomePage() {
               </div>
               <div>
                 <a href="#" className="font-semibold text-gray-900">
-                  التعليم K12
+                  تعليم K12
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
@@ -207,7 +206,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1  text-sm text-gray-600">
-                  تمكين نموك المهني من خلال Ulearning Classroom رقم 
+                  تمكين نموك المهني من خلال ULearning Classroom رقم 
                   والمحتوى الخاص بالصناعة.
                 </p>
               </div>
@@ -235,7 +234,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  قم ببناء أكاديمية تكنولوجيا المعلومات والاتصالات الخاصة بك مع Ulearning وHuaWei
+                  قم ببناء أكاديمية تكنولوجيا المعلومات والاتصالات الخاصة بك مع ULearning وHuaWei
                 </p>
               </div>
             </div>
@@ -263,7 +262,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  مستودع تعلم Ulearning: قيادة التحول الرقمي 
+                  مستودع تعلم ULearning: قيادة التحول الرقمي 
                   في التعليم.
                 </p>
               </div>
@@ -300,11 +299,11 @@ export default function HomePage() {
               </div>
               <div>
                 <a href="#" className="font-semibold text-gray-800">
-                  دليل الهجرة
+                  دليل ترحيل البيانات
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  الانتقال السلس إلى Ulearning LMS: خطوات سهلة المتابعة.
+                  الانتقال السلس إلى ULearning LMS: خطوات سهلة المتابعة.
                 </p>
               </div>
             </div>
@@ -459,7 +458,7 @@ export default function HomePage() {
               </div>
               <div className="flex-1 ml-8">
                 <div className="text-lg font-semibold mb-2">
-                  إصدار Ulearning 202312
+                  إصدار ULearning 202312
                 </div>
                 <ul className="list-disc text-sm pl-4 text-gray-600">
                   <li>

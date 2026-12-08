@@ -154,7 +154,7 @@ export const searchPlaceholderMap = {
   "zh-TW": "搜索文檔...",
   "id-ID": "Cari dokumentasi...",
   "th-TH": "ค้นหาเอกสาร...",
-  "ar": "بحث في التوثيق...",
+  "ar": "البحث في الوثائق...",
 };
 
 /** @type {Readonly<Record<Locale, string>>} */

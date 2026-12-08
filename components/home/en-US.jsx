@@ -7,8 +7,7 @@ export default function HomePage() {
         <div className="mt-6 mb-16">
           <h1 className="text-4xl font-bold text-gray-800">Documentation</h1>
           <p className="text-xl text-gray-600 mt-4">
-            Explore our guides and examples to unlock the full potential of
-            Smart Education.
+            EExplore our guides and examples to get the most out of our smart education solutions
           </p>
           <div className="mt-8">
             <a
@@ -17,7 +16,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
             >
               <button className="bg-brand text-white py-2 px-4 rounded-md shadow-md hover:bg-brand-hover transition-colors">
-                Explore video tutorials
+                Watch video tutorials
               </button>
             </a>
           </div>
@@ -30,31 +29,31 @@ export default function HomePage() {
             </h3>
             <ul className="mt-4 text-brand">
               <li className="mt-1 mb-1">
-                <Link href="/ulearning/admin/overview">Administrator</Link>
+                <Link href="/ULearning/admin/overview">Administrator</Link>
               </li>
               <li className="mt-1 mb-1">
-                <Link href="/ulearning/teacher/overview">Teacher</Link>
+                <Link href="/ULearning/teacher/overview">Teacher</Link>
               </li>
               <li className="mt-1 mb-1">
-                <Link href="/ulearning/student/overview">Student</Link>
+                <Link href="/ULearning/student/overview">Student</Link>
               </li>
             </ul>
           </div>
           <div>
             <h3 className="text-xl text-gray-800 font-semibold">
-              UClass Smart Classroom
+              uClass Smart Classroom
             </h3>
             <ul className="mt-4 text-brand">
               <li className="mt-1 mb-1">Administrator</li>
-              <li className="mt-1 mb-1">Instructor</li>
-              <li className="mt-1 mb-1">Learner</li>
+              <li className="mt-1 mb-1">Teacher</li>
+              <li className="mt-1 mb-1">Student</li>
               <li className="mt-1 mb-1">All Features</li>
-              <li className="mt-1 mb-1">Best Practice</li>
+              <li className="mt-1 mb-1">Best Practices</li>
             </ul>
           </div>
           <div>
             <h3 className="text-xl text-gray-800 font-semibold">
-              UTest Online Exam
+              uTest Online Examination
             </h3>
             <ul className="mt-4 text-brand">
               <li className="mt-1 mb-1">
@@ -207,7 +206,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1  text-sm text-gray-600">
-                  Empowering Your Professional Growth with Ulearning Classroom
+                  Empowering Your Professional Growth with ULearning Classroom
                   and Industry-Specific Content.
                 </p>
               </div>
@@ -235,7 +234,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  Build your ICT Academy with Ulearning And HuaWei
+                  Build your ICT Academy with ULearning And HuaWei
                 </p>
               </div>
             </div>
@@ -263,7 +262,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  Ulearning Learning Repository: Driving Digital Transformation
+                  ULearning Learning Repository: Driving Digital Transformation
                   in Education.
                 </p>
               </div>
@@ -304,7 +303,7 @@ export default function HomePage() {
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  Seamless Migration to Ulearning LMS: Easy-to-Follow Steps.
+                  Seamless Migration to ULearning LMS: Easy-to-Follow Steps.
                 </p>
               </div>
             </div>
@@ -327,7 +326,7 @@ export default function HomePage() {
               </div>
               <div>
                 <a href="#" className="font-semibold text-gray-800">
-                  Prepare New Semester
+                  Prepare For a New Semester
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
@@ -354,7 +353,7 @@ export default function HomePage() {
               </div>
               <div>
                 <a href="#" className="font-semibold text-gray-800">
-                  5E Classroom with UClass
+                  5E Classroom with uClass
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
@@ -381,11 +380,11 @@ export default function HomePage() {
               </div>
               <div>
                 <a href="#" className="font-semibold text-gray-800">
-                  Prepare Large-scale Examnation
+                  Prepare Large-scale Examnations
                   <span className="absolute inset-0"></span>
                 </a>
                 <p className="mt-1 text-sm text-gray-600">
-                  Organize a large-scale examination using Utest.
+                  Organize large-scale examinations using uTest.
                 </p>
               </div>
             </div>
@@ -459,7 +458,7 @@ export default function HomePage() {
               </div>
               <div className="flex-1 ml-8">
                 <div className="text-lg font-semibold mb-2">
-                  Ulearning Release 202312
+                  ULearning Release 202312
                 </div>
                 <ul className="list-disc text-sm pl-4 text-gray-600">
                   <li>
@@ -496,11 +495,11 @@ export default function HomePage() {
               </div>
               <div className="flex-1 ml-8">
                 <div className="text-lg font-semibold mb-2">
-                  UClass Release202311: add AI support
+                  UClass Release 202311: add AI support
                 </div>
                 <p className="text-sm mt-2 text-gray-600">
                   {" "}
-                  UClass platform has been enriched with AI capabilities,
+                  uClass platform has been enriched with AI capabilities,
                   empowering advanced learning features. Experience personalized
                   content suggestions through an integrated AI-powered
                   recommendation system. Gain accurate feedback with AI-based
