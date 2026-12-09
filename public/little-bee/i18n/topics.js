@@ -1191,24 +1191,24 @@ globalThis.HELP_I18N_TOPICS = {
     "ar": "البدء السريع للمسؤولين في uAgent: إدارة مساعد ذكاء اصطناعي"
   },
   "在 uAgent 管理员端中如何应用管理：发布应用至智能体广场？": {
-    "en": "Application management: Publish an application to the agent marketplace",
-    "fr": "Gestion des applications : Publier une application dans la galerie d’agents",
-    "ar": "إدارة التطبيقات: نشر تطبيق في ساحة الوكلاء"
+    "en": "AI tool management: Publish an AI tool to the AI Agent Plaza",
+    "fr": "Gestion des outils d’IA : Publier un outil d’IA dans la galerie des agents IA",
+    "ar": "إدارة أدوات الذكاء الاصطناعي: نشر أداة ذكاء اصطناعي في ساحة المساعدين"
   },
   "应用管理：发布应用至智能体广场": {
-    "en": "Application management: Publish an application to the agent marketplace",
-    "fr": "Gestion des applications : Publier une application dans la galerie d’agents",
-    "ar": "إدارة التطبيقات: نشر تطبيق في ساحة الوكلاء"
+    "en": "AI tool management: Publish an AI tool to the AI Agent Plaza",
+    "fr": "Gestion des outils d’IA : Publier un outil d’IA dans la galerie des agents IA",
+    "ar": "إدارة أدوات الذكاء الاصطناعي: نشر أداة ذكاء اصطناعي في ساحة المساعدين"
   },
   "在 uAgent 管理员端中如何应用管理：添加外部应用？": {
-    "en": "Application management: Add external applications",
-    "fr": "Gestion des applications : Ajouter des applications externes",
-    "ar": "إدارة التطبيقات: إضافة تطبيقات خارجية"
+    "en": "AI tool management: Add external AI tools",
+    "fr": "Gestion des outils d’IA : Ajouter des outils d’IA externes",
+    "ar": "إدارة أدوات الذكاء الاصطناعي: إضافة أدوات ذكاء اصطناعي خارجية"
   },
   "应用管理：添加外部应用": {
-    "en": "Application management: Add external applications",
-    "fr": "Gestion des applications : Ajouter des applications externes",
-    "ar": "إدارة التطبيقات: إضافة تطبيقات خارجية"
+    "en": "AI tool management: Add external AI tools",
+    "fr": "Gestion des outils d’IA : Ajouter des outils d’IA externes",
+    "ar": "إدارة أدوات الذكاء الاصطناعي: إضافة أدوات ذكاء اصطناعي خارجية"
   },
   "在 uAgent 管理员端中如何快速上手？": {
     "en": "Get started",
@@ -6141,9 +6141,9 @@ globalThis.HELP_I18N_TOPICS = {
     "ar": "ساحة التطبيقات"
   },
   "应用管理": {
-    "en": "Application management",
-    "fr": "Gestion des applications",
-    "ar": "إدارة التطبيقات"
+    "en": "AI tool management",
+    "fr": "Gestion des outils d’IA",
+    "ar": "إدارة أدوات الذكاء الاصطناعي"
   },
   "开始考试": {
     "en": "Start an exam",

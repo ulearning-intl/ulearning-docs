@@ -1,9 +1,9 @@
 {
   "index": {
-    "title": "جدول التدريس والإعدادات",
+    "title": "جدول التدريس وإعداداته",
     "display": "hidden"
   },
   "teaching-plan-unit": "تنظيم خطة التدريس (الوحدات)",
-  "learning-plan": "إعداد خطة التعلّم",
+  "learning-plan": "إعداد خطة التعلم",
   "assessment-and-certificate": "إعداد التقييم والشهادات"
 }

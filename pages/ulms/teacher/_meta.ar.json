@@ -9,9 +9,9 @@
   "course-member-management": "إدارة أعضاء المقرر الدراسي",
   "course-resource-management": "إدارة موارد المقرر الدراسي",
   "exam-resource-management": "إدارة موارد الامتحانات",
-  "teaching-schedule-and-settings": "الجدول والإعدادات",
+  "teaching-schedule-and-settings": "جدول التدريس وإعداداته",
   "pre-class-preparation": "التحضير قبل الحصة",
-  "in-class-teaching": "التدريس أثناء الحصة",
-  "post-class-work": "العمل بعد الحصة",
+  "in-class-teaching": "تقديم الحصة",
+  "post-class-work": "أعمال ما بعد الحصة",
   "view-teaching-data": "عرض بيانات التدريس"
 }
