@@ -1,3 +1,5 @@
+const path = require("node:path");
+
 const withNextra = require("nextra")({
   theme: "nextra-theme-docs",
   themeConfig: "./theme.config.js",
@@ -6,7 +8,13 @@ const withNextra = require("nextra")({
     codeblocks: false,
   },
   defaultShowCopyCode: true,
+  transform(source) {
+    // Keep Nextra's page export and expose the same compiled body to /doc-content.
+    return `${source}\nexport { MDXContent as DocumentBody, __nextraPageOptions as documentOptions };\n`;
+  },
 });
+
+const pagesDirectory = path.join(__dirname, "pages");
 
 const locales = [
   "en-US",
@@ -31,6 +39,22 @@ module.exports = withNextra({
     locales,
     defaultLocale: "en-US",
     localeDetection: false,
+  },
+  webpack(config) {
+    const markdownRules = config.module.rules.filter((rule) =>
+      rule.use?.some?.(({ loader, options }) => loader === "nextra/loader" && !options.isMetaImport)
+    );
+    const [importRule, pageRule] = markdownRules;
+    if (!importRule || !pageRule?.use.at(-1).options.isPageImport) {
+      throw new Error("Unable to share compiled Nextra document pages");
+    }
+
+    // Both routes must use the same loader chain so Webpack shares the MDX module.
+    importRule.exclude = pagesDirectory;
+    pageRule.exclude = pagesDirectory;
+    config.module.rules.push({ ...pageRule, include: pagesDirectory, exclude: undefined, issuer: undefined });
+
+    return config;
   },
   async redirects() {
     return [

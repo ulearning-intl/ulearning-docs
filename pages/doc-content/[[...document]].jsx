@@ -1,20 +1,12 @@
 import { lazy, Suspense } from "react";
-import { readFile } from "node:fs/promises";
+import { access } from "node:fs/promises";
 import path from "node:path";
-import { buildDynamicMDX } from "nextra/remote";
-import { RemoteContent, SSGContext } from "nextra/ssg";
 import DocsLayout from "nextra-theme-docs";
 import "nextra-theme-docs/style.css";
 import themeConfig from "../../theme.config";
 import styles from "../../components/embed-document.module.css";
 
-// The site homepages import their own React components.
-const homePages = {
-  "en-US": lazy(() => import("../index.en-US.mdx")),
-  "fr-FR": lazy(() => import("../index.fr-FR.mdx")),
-  ar: lazy(() => import("../index.ar.mdx")),
-  "zh-CN": lazy(() => import("../index.zh-CN.mdx")),
-};
+const documentComponents = new Map();
 
 const frontMatter = {
   layout: "full",
@@ -36,49 +28,51 @@ export async function getStaticProps({ params, locale }) {
   }
 
   const slug = segments.join("/") || "index";
-  if (slug === "index" && Object.hasOwn(homePages, locale)) {
-    return { props: { homeLocale: locale } };
-  }
-
   for (const candidate of [slug, `${slug}/index`]) {
-    const filePath = path.join(process.cwd(), "pages", `${candidate}.${locale}.mdx`);
-    let source;
+    const documentPath = `${candidate}.${locale}`;
+    const filePath = path.join(process.cwd(), "pages", `${documentPath}.mdx`);
     try {
-      source = await readFile(filePath, "utf8");
+      await access(filePath);
     } catch (error) {
       if (error.code === "ENOENT" || error.code === "ENOTDIR") continue;
       throw error;
     }
 
-    const mdx = await buildDynamicMDX(source, { filePath, locale, defaultShowCopyCode: true });
-    const { title } = JSON.parse(mdx.__nextra_dynamic_opts);
-    return { props: { mdx, title: title ?? null } };
+    return { props: { documentPath } };
   }
 
   return { notFound: true };
 }
 
-export default function DocumentContent({ homeLocale, mdx, title }) {
-  const Home = homePages[homeLocale];
-
+function CompiledDocument({ Body, options }) {
   return (
     <div className={styles.document}>
       <DocsLayout
         themeConfig={themeConfig}
-        pageOpts={{ frontMatter, headings: [], pageMap: [], title }}
+        pageOpts={{
+          ...options.pageOpts,
+          frontMatter: { ...options.pageOpts.frontMatter, ...frontMatter },
+          pageMap: [],
+        }}
       >
-        {Home ? (
-          <Suspense fallback={null}>
-            <Home />
-          </Suspense>
-        ) : (
-          <SSGContext.Provider value={mdx}>
-            <RemoteContent />
-          </SSGContext.Provider>
-        )}
+        <Body />
       </DocsLayout>
     </div>
   );
+}
+
+export default function DocumentContent({ documentPath }) {
+  if (!documentComponents.has(documentPath)) {
+    documentComponents.set(documentPath, lazy(async () => {
+      const { DocumentBody, documentOptions } = await import(
+        /* webpackInclude: /\.(en-US|fr-FR|ar|zh-CN)\.mdx$/ */
+        `../${documentPath}.mdx`
+      );
+      return { default: () => <CompiledDocument Body={DocumentBody} options={documentOptions} /> };
+    }));
+  }
+  const Document = documentComponents.get(documentPath);
+  return <Suspense fallback={null}><Document /></Suspense>;
 }
 
 DocumentContent.contentOnly = true;
