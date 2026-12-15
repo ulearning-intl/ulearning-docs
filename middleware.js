@@ -10,6 +10,9 @@ export function middleware(req, event) {
     return NextResponse.rewrite(new URL("/little-bee/index.html", req.url));
   }
   if (pathname.startsWith("/little-bee/")) return NextResponse.next();
+  if (pathname === "/doc-content" || pathname.startsWith("/doc-content/")) {
+    return NextResponse.next();
+  }
 
   const isUClassStart = /^\/uclass\/start\/?$/.test(pathname);
 

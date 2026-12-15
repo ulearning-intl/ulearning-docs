@@ -1,0 +1,16 @@
+.document {
+  background: #fff;
+}
+
+:global(.dark) .document {
+  background: #111;
+}
+
+.document :global(.nextra-sidebar-container) {
+  display: none;
+}
+
+.document article {
+  min-height: 100vh;
+  padding-block: 0.5rem 1.5rem;
+}
