@@ -1,0 +1,10 @@
+#!/bin/bash
+set -e
+
+deploy_dir="/home/wenhua/jenkins/ulearning-docs"
+
+build_dir=$(sshpass -p psd ssh pip "mktemp -d -- ${deploy_dir@Q}-build.XXXXXXXX")
+trap 'sshpass -p psd ssh pip "rm -rf -- ${build_dir@Q}" || true' EXIT
+
+sshpass -p psd scp -r -O "${WORKSPACE:-/var/jenkins_home/workspace/ulearning-docs}" "pip:${build_dir@Q}/ulearning-docs"
+sshpass -p psd ssh pip "cd ${build_dir@Q}/ulearning-docs && bash ./server.sh deploy ${deploy_dir@Q}"

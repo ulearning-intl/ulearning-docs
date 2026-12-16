@@ -43,6 +43,15 @@ else
   exit "$BUILD_EXIT_CODE"
 fi
 
+if [[ ${1:-} == deploy ]]; then
+  build_dir=$PWD
+  deploy_dir=${2:?Missing deployment directory}
+  [[ $deploy_dir == /* && $deploy_dir != */ && $build_dir == "$deploy_dir"-build.*/ulearning-docs ]]
+  sudo rm -rf -- "$deploy_dir"
+  mv -T -- "$build_dir" "$deploy_dir"
+  cd "$deploy_dir"
+fi
+
 echo "--- running ---"
 pm2 delete ulearning-docs || true
 pm2 start -n ulearning-docs npm -- run start
