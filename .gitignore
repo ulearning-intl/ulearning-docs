@@ -7,3 +7,4 @@ public/*.toml
 public/.nextra
 .vercel
 .assistant-data/
+.ai_outputs/
