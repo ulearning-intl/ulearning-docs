@@ -3,7 +3,7 @@ const path = require("node:path");
 const withNextra = require("nextra")({
   theme: "nextra-theme-docs",
   themeConfig: "./theme.config.js",
-  staticImage: true,
+  staticImage: process.env.STATIC_IMAGE !== "false",
   flexsearch: {
     codeblocks: false,
   },

@@ -2,6 +2,12 @@
 
 set -eo pipefail
 
+build_script=${3:-build}
+case "$build_script" in
+  build|build:fast) ;;
+  *) echo "Unknown build script: $build_script" >&2; exit 2 ;;
+esac
+
 echo "--- ulearning-docs server starting ---"
 
 export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
@@ -31,7 +37,7 @@ else
   export NODE_OPTIONS="${NODE_OPTIONS:+$NODE_OPTIONS }--max-old-space-size=$BUILD_HEAP_MB"
 fi
 
-if npm run build; then
+if npm run "$build_script"; then
   echo "--- build completed ---"
 else
   BUILD_EXIT_CODE=$?
