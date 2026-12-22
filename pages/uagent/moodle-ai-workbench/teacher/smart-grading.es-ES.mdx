@@ -1,0 +1,98 @@
+---
+title: Calificación con IA
+---
+
+# Calificación con IA
+
+La calificación con IA te permite evaluar tareas de Moodle con los criterios que definas. Después de seleccionar un curso y una tarea, puedes probar los criterios con una entrega y revisar las puntuaciones y los comentarios antes de calificar todo el lote. Una vez revisados los resultados, selecciona **Confirmar envío** para guardar las calificaciones correspondientes en la tarea original de Moodle.
+
+## ¿Qué tareas se pueden calificar?
+
+Puedes calificar actividades de tipo **Tarea** que los estudiantes entreguen individualmente. Si varios estudiantes presentan una única entrega de grupo, califícala manualmente en Moodle. Si los grupos solo se usan para asignar docentes y las entregas siguen siendo individuales, puedes calificar aquellas para las que tengas permiso.
+
+<div className="moodle-grading-scope-table">
+
+| Aspecto | Condiciones |
+| --- | --- |
+| Entrega | Se incluyen las entregas del intento actual que ya se enviaron, contienen una respuesta y están pendientes de calificación. Se omiten los borradores, los intentos anteriores y las entregas ya calificadas. Un cero cuenta como calificación. |
+| Contenido | Se admiten texto en línea y archivos TXT, DOCX y PDF. El texto y los archivos adjuntos de una misma entrega se evalúan juntos. Para imágenes PNG o JPEG, elige un modelo con capacidad de visión y activa **Analizar imágenes**. |
+| Calificación | La IA puede sugerir puntuaciones cuando la tarea usa puntos y la calificación máxima es mayor que cero. Con **Calificación simple directa**, puedes guardar las calificaciones en Moodle después de revisarlas. Si usas una guía de evaluación o una rúbrica que se pueda convertir en criterios, consulta las sugerencias y completa el formulario original en Moodle. Las tareas sin calificación o con escala solo se pueden consultar. |
+
+</div>
+
+## Cómo calificar una tarea
+
+### 1. Selecciona el curso y la tarea
+
+Accede a Moodle con una cuenta docente que tenga permiso para calificar tareas. Abre **Espacio de trabajo de IA** en la barra superior y selecciona **Calificación con IA** en el menú lateral.
+
+![Espacio de trabajo con la tarea y los criterios de calificación en el panel principal](/Images-New/uAgent/moodle-ai-workbench/smart-grading/1.png)
+
+1. Pulsa **Seleccionar curso**, elige uno de tus cursos y confirma. Si hay cursos con el mismo nombre, comprueba el período académico y el número de estudiantes.
+2. Pulsa **Seleccionar tarea**. Busca la tarea, comprueba la calificación máxima y el número de entregas pendientes y confirma la selección.
+3. Verifica los nombres del curso y de la tarea antes de definir los criterios. Si cambias de curso, tendrás que seleccionar otra vez la tarea y configurar los criterios.
+
+![Selector de tareas con el nombre, la calificación máxima y las entregas pendientes](/Images-New/uAgent/moodle-ai-workbench/smart-grading/2.png)
+
+### 2. Configura los criterios y las opciones de calificación
+
+En **Criterios de calificación**, indica qué debe demostrar el estudiante para obtener puntos en cada criterio. Asigna un peso que refleje su contribución a la calificación total.
+
+![Formulario de criterios con sus descripciones y pesos](/Images-New/uAgent/moodle-ai-workbench/smart-grading/3.png)
+
+| Punto de partida | Qué hacer |
+| --- | --- |
+| Crear tus propios criterios | Introduce el nombre, la descripción y el peso de cada criterio. Pulsa **Añadir criterio** para crear más filas. Puedes definir de 1 a 10 criterios con pesos enteros positivos que sumen el 100 %. Usa **Instrucciones adicionales** para especificar condiciones especiales. |
+| Reutilizar un formulario | Revisa el formulario si ya se cargó desde la tarea. También puedes pulsar **Seleccionar plantilla**, revisar una guía de evaluación o una rúbrica y pulsar **Usar esta plantilla**. Los cambios se aplican solo a esta calificación. |
+| Generar un borrador con IA | Pulsa **Generar con IA** y contrasta los criterios y pesos propuestos con las instrucciones de la tarea. **Aplicar al formulario** sustituye los criterios actuales. Puedes editarlos después. |
+
+En **Opciones de calificación**, elige el modelo y el nivel de exigencia. Para evaluar respuestas manuscritas o imágenes, selecciona un modelo con capacidad de visión y comprueba que **Analizar imágenes** esté activado. Si quieres incluir comentarios, activa los comentarios con IA y elige el tono. Puedes desactivarlos si solo necesitas puntuaciones.
+
+![Lista de modelos y opciones de exigencia, análisis de imágenes y comentarios](/Images-New/uAgent/moodle-ai-workbench/smart-grading/4.png)
+
+### 3. Prueba los criterios con una entrega
+
+Pulsa **Probar calificación** al pie del formulario. El sistema evalúa una entrega. A la izquierda aparecen la respuesta y sus archivos adjuntos. A la derecha se muestran la puntuación total, el desglose por criterio y los comentarios, si están activados.
+
+![Prueba de calificación con la entrega a la izquierda y las puntuaciones a la derecha](/Images-New/uAgent/moodle-ai-workbench/smart-grading/5.png)
+
+Contrasta cada puntuación con la respuesta original y las condiciones que definiste. Si un resultado no se ajusta a lo esperado, pulsa **Cerrar**, aclara el criterio correspondiente y repite la prueba.
+
+- Para comparar distintas respuestas, modifica la copia de prueba de la izquierda y pulsa **Volver a calificar**. Solo se modifica esa copia. Puedes abrir los archivos adjuntos.
+- Pulsa **Siguiente entrega** para probar otra respuesta. Las pruebas no se incorporan a las calificaciones ni al historial.
+- Las operaciones de IA consumen créditos según el uso real. Generar criterios consume créditos aunque descartes el borrador. Cada prueba, recalificación y prueba de la siguiente entrega se contabiliza por separado. La calificación del lote se contabiliza por su consumo total. Pulsa el saldo de créditos al pie del menú lateral para consultar **Mi consumo**.
+
+### 4. Confirma el número de entregas e inicia la calificación
+
+Vuelve al formulario y pulsa **Iniciar calificación**. Comprueba el nombre de la tarea y el número de entregas en el cuadro de diálogo y confirma el inicio. Si el número ha cambiado, revisa las entregas más recientes antes de continuar.
+
+![Confirmación de inicio con el nombre de la tarea y la cantidad de entregas](/Images-New/uAgent/moodle-ai-workbench/smart-grading/6.png)
+
+Pulsa **Ver resultados** para seguir el progreso. También puedes salir y abrir **Historial** en la esquina superior derecha de Calificación con IA para consultar la tarea más tarde. El estado **Pendiente de revisión** indica que ya puedes revisar los resultados. Si existe un proceso de calificación para esa tarea, ábrelo para continuar.
+
+### 5. Revisa los resultados y envía las calificaciones
+
+En un lote **Pendiente de revisión**, pulsa la fila de un estudiante para ver su entrega. Compara la respuesta y los archivos de la izquierda con las puntuaciones y los comentarios de la derecha. **Aprobar revisión se aplica a todo el lote.** Revisa todas las entregas que vayas a enviar.
+
+![Revisión de una entrega con los resultados por criterio y los controles del lote](/Images-New/uAgent/moodle-ai-workbench/smart-grading/7.png)
+
+1. Si quieres asignar otra puntuación a una entrega, califícala primero en la tarea original de Moodle. Si necesitas cambiar los criterios de todo el lote, pulsa **Cancelar calificación**, confirma y vuelve al formulario. Al cancelar se descartan las sugerencias del lote.
+2. Pulsa **Aprobar revisión**, lee el cuadro de confirmación y pulsa **Confirmar envío**. Las calificaciones correspondientes y los comentarios activados se guardan en la tarea original. Se omiten las entregas que dieron error o que ya tienen una calificación.
+
+![Confirmación final antes de enviar las calificaciones revisadas a Moodle](/Images-New/uAgent/moodle-ai-workbench/smart-grading/8.png)
+
+3. Busca el curso y la tarea en **Historial** y comprueba su estado. Abre la página de calificación de la tarea en Moodle para verificar la puntuación y los comentarios del intento actual. Si se usa el flujo de trabajo de calificación, una persona con permiso debe publicar las calificaciones en Moodle. Si ya son visibles para los estudiantes y no requieren publicación adicional, podrán verse en cuanto se guarden.
+
+![Historial con el progreso de la calificación y el estado de revisión](/Images-New/uAgent/moodle-ai-workbench/smart-grading/9.png)
+
+*Puedes distinguir tareas con el mismo nombre por el curso, la puntuación máxima, la cantidad de entregas y la fecha de creación. Eliminar una entrada del historial conserva las calificaciones ya guardadas en Moodle.*
+
+## Resolución de problemas
+
+| Situación | Qué hacer |
+| --- | --- |
+| No encuentras el espacio de trabajo, el curso o la tarea | Comprueba que usas tu cuenta docente y pide al administrador que revise tu autorización de IA y los cupos disponibles. Si solo falta la tarea, comprueba el curso, los permisos de calificación, los grupos y la asignación de evaluadores en Moodle. |
+| No hay entregas pendientes | En la tarea original, verifica que los estudiantes hayan enviado sus respuestas y que el intento actual siga pendiente de calificación. Inicia el proceso cuando haya una entrega pendiente. |
+| Error al calificar una imagen o un archivo | Abre la entrega para consultar la causa. Para imágenes, revisa el modelo y **Analizar imágenes**. Si un archivo necesario está cifrado, dañado, excede los límites o es un archivo de audio, video o comprimido, califica esa entrega manualmente en Moodle. Las demás entregas admitidas pueden continuar. |
+| Hay un nuevo intento, una calificación bloqueada o dudas sobre el guardado | Consulta en Moodle la última entrega, la calificación existente y su estado de bloqueo. Evalúa la nueva versión si el estudiante volvió a enviar su trabajo. Si se agotó el tiempo de espera al guardar, verifica qué se guardó antes de procesar las entradas pendientes. |
+| El servicio venció, faltan créditos o no hay modelos disponibles | Pide al administrador que compruebe la vigencia del servicio, el saldo compartido y los modelos habilitados en **Servicios de IA**. Inicia otra tarea cuando se restablezca el servicio. |

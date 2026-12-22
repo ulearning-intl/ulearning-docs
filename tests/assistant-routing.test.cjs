@@ -21,6 +21,8 @@ test("every listed document resolves to its assigned role without overlaps", () 
 test("role directories and quick-start pages match their intended audiences", () => {
   const cases = [
     ["/uagent/administrator/login", "admin"],
+    ["/uagent/moodle-ai-workbench/administrator/activate-workbench", "admin"],
+    ["/uagent/moodle-ai-workbench/teacher/smart-grading", "teacher"],
     ["/urecord/administrator/account-management/registration-and-login", "admin"],
     ["/urecord/supervisor/account-management/registration-and-login", "supervisor"],
     ["/urecord/quick-start/quick-start-for-supervisors", "supervisor"],

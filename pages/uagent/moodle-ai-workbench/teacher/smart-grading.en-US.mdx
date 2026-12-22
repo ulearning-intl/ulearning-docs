@@ -1,0 +1,98 @@
+---
+title: AI Grading
+---
+
+# AI Grading
+
+AI Grading helps you grade Moodle assignments against criteria you set. Select a course and assignment, then test the criteria on one submission. Check the scores and feedback before grading the batch. Once you have reviewed the results, select **Confirm submission** to save eligible grades to the original Moodle assignment.
+
+## Which assignments can I grade?
+
+Use AI Grading for Moodle **Assignment** activities that students submit individually. Grade shared group submissions manually in Moodle. If your course uses groups to allocate teachers but students submit individually, you can grade the submissions assigned to you.
+
+<div className="moodle-grading-scope-table">
+
+| Check | What qualifies |
+| --- | --- |
+| Submission status | Only submitted work from the current attempt that contains an answer and has no grade is eligible. Drafts, earlier attempts and previously graded submissions are skipped. A grade of zero counts as an existing grade. |
+| Content | Online text, TXT, DOCX and PDF are supported. The text and attachments in one submission are assessed together. For PNG or JPEG images, choose a vision-capable model and enable **Analyze images**. |
+| Grading setup | With point-based grading and a maximum grade above zero, AI can suggest scores. With **Simple direct grading**, you can save reviewed grades to Moodle. With a marking guide or a rubric that can be converted into criteria, use the suggestions to complete the original grading form in Moodle. Assignments using a scale or no grade are view-only. |
+
+</div>
+
+## How to grade an assignment
+
+### 1. Select a course and assignment
+
+Sign in to Moodle as a teacher with permission to grade assignments. Open **AI Workspace** in the top navigation, then **AI Grading** in the sidebar.
+
+![AI Grading in the Moodle workspace, with the assignment and grading criteria in the main panel](/Images-New/uAgent/moodle-ai-workbench/smart-grading/1.png)
+
+1. Choose **Select course**, select a course you teach and confirm. Use the term and student count to distinguish courses with the same name.
+2. Choose **Select assignment**. Check the maximum grade and number of submissions to grade, then confirm your selection.
+3. Check the course and assignment names before setting the criteria. If you switch courses, select the assignment and set the criteria again.
+
+![Assignment selector showing the name, maximum grade and number of submissions to grade](/Images-New/uAgent/moodle-ai-workbench/smart-grading/2.png)
+
+### 2. Set grading criteria and options
+
+Under **Grading criteria**, describe what earns credit for each criterion and assign its weight. The weight determines how much that criterion contributes to the overall grade.
+
+![Grading criteria with their descriptions and weights](/Images-New/uAgent/moodle-ai-workbench/smart-grading/3.png)
+
+| Starting point | What to do |
+| --- | --- |
+| Write your own | Enter a name, description and weight for each criterion. Use **Add criterion** for additional rows. You can have 1 to 10 criteria. Weights must be positive whole numbers totaling 100%. Use **Instructions (optional)** for any additional scoring rules. |
+| Reuse a grading form | Check any form already loaded from the assignment. Alternatively, open **Select template**, preview a marking guide or rubric and select **Use this template**. Edits apply to this grading task only. |
+| Generate a draft | Select **Generate with AI** and check the proposed criteria and weights against the assignment instructions. **Apply to form** replaces the current criteria. You can then edit them. |
+
+Under **Grading options**, choose the model and grading strictness. For handwritten or image submissions, choose a vision-capable model and check that **Analyze images** is on. Enable AI feedback and select a tone if you want written comments. Leave it off for scores only.
+
+![Grading options with the model list open, grading strictness, image analysis and feedback controls](/Images-New/uAgent/moodle-ai-workbench/smart-grading/4.png)
+
+### 3. Test the criteria on one submission
+
+Select **Test grading** at the bottom of the form. The workspace grades one submission. The student’s answer and attachments appear on the left. The total, scores by criterion and any enabled feedback appear on the right.
+
+![Test result with the submission on the left and the scores on the right](/Images-New/uAgent/moodle-ai-workbench/smart-grading/5.png)
+
+Compare each score with the original answer and your criteria. If the reasoning does not match your expectations, select **Close**, clarify the relevant criterion and test again.
+
+- To compare different answers, edit the test copy on the left and select **Regrade**. Only the test copy changes. Select an attachment to view it.
+- Select **Next submission** to try another answer. Test results are for preview only and do not appear in Moodle grades or grading history.
+- AI operations consume credits based on actual usage. Generating criteria incurs usage even if you discard the draft. Each test, regrade and test of the next submission is charged separately. Batch grading is charged for the batch’s actual usage. Select the credit balance at the bottom of the sidebar to see **My usage details**.
+
+### 4. Confirm the batch and start grading
+
+Return to the grading form and select **Start grading**. Check the assignment name and submission count in the dialog, then confirm the start. If the count has changed, check the latest submissions before continuing.
+
+![Confirmation dialog with the assignment name and number of submissions in the batch](/Images-New/uAgent/moodle-ai-workbench/smart-grading/6.png)
+
+Select **View results** to follow progress, or return later through **History** at the top right of AI Grading and select the assignment. When the status changes to **Pending review**, the results are ready to check. If a task already exists for the assignment, open that task to continue.
+
+### 5. Review the results and submit grades
+
+Open a task marked **Pending review** and select a student’s row to expand the submission. Compare the answer and attachments on the left with the scores and feedback on the right. **Approve review applies to the entire batch.** Check every result you intend to submit.
+
+![Review page showing an expanded submission, suggested scores and batch review controls](/Images-New/uAgent/moodle-ai-workbench/smart-grading/7.png)
+
+1. To assign a different grade to an individual submission, grade it manually in the original Moodle assignment first. To change the criteria for the entire batch, select **Cancel grading**, confirm and return to the form. Canceling discards the batch’s suggestions.
+2. Select **Approve review**, read the confirmation dialog and select **Confirm submission**. Eligible grades and any enabled feedback are saved to the original assignment. Failed submissions and those that already have grades are skipped.
+
+![Final confirmation before submitting reviewed grades to Moodle](/Images-New/uAgent/moodle-ai-workbench/smart-grading/8.png)
+
+3. In **History**, find the course and assignment and check the task status. Open the assignment’s grading page in Moodle to verify the grade and feedback for the current attempt. If marking workflow is enabled, an authorized user must release the grades in Moodle. Otherwise, students may see a visible grade as soon as it is saved.
+
+![Grading history showing the progress and review status of each task](/Images-New/uAgent/moodle-ai-workbench/smart-grading/9.png)
+
+*Use the course, maximum grade, submission count and creation time to distinguish assignments with the same name. Deleting a history entry does not remove grades already saved in Moodle.*
+
+## Troubleshooting
+
+| What you see | What to check |
+| --- | --- |
+| The workspace, course or assignment is missing | Sign in with your teacher account and ask the administrator to check your AI authorization and seat availability. If only the assignment is missing, check the course, grading permissions, groups and marker allocation in Moodle. |
+| There are no submissions to grade | Open the original assignment and check whether the students submitted their work and whether their current attempts already have grades. Start when there is a new submission awaiting grading. |
+| An image or attachment could not be graded | Expand the submission to read the reason. Check the model and **Analyze images** setting for images. If a required attachment is encrypted, damaged, over the limit, an audio or video file, or an archive, grade that submission manually in Moodle. Other eligible submissions can still be graded. |
+| A student resubmitted, a grade is locked or the save result is unclear | Check the latest attempt, existing grade and lock status in Moodle. Assess the new version after a resubmission. If saving timed out, verify which grades were saved before dealing with the remaining entries. |
+| The service expired, credits are insufficient or no model is available | Ask the administrator to check the service dates, shared credit balance and enabled models in **AI Services**. Start a new task once service is available. |

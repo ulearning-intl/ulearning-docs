@@ -1,6 +1,6 @@
 .entry {
   position: fixed;
-  right: 60px;
+  inset-inline-end: 60px;
   bottom: 36px;
   z-index: 30;
   display: block;
@@ -13,7 +13,7 @@
 
 @media (max-width: 959.98px) {
   .entry {
-    right: 20px;
+    inset-inline-end: 20px;
     bottom: 24px;
   }
 

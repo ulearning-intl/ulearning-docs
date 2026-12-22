@@ -12,6 +12,10 @@
     "/uagent/administrator/system-management/ai-tool-management",
     "/uagent/administrator/system-management/knowledge-base-management",
     "/uagent/administrator/system-management/site-settings",
+    "/uagent/moodle-ai-workbench/administrator",
+    "/uagent/moodle-ai-workbench/administrator/activate-workbench",
+    "/uagent/moodle-ai-workbench/administrator/resource-usage",
+    "/uagent/moodle-ai-workbench/administrator/user-authorization",
     "/uagent/quick-start-for-administrators",
     "/uagent/quick-start/quick-start-for-administrators",
     "/urecord/admin/imported/AI课堂评价（需有AI算力服务器）/AI课堂评价报告",
@@ -114,6 +118,8 @@
     "/urecord/student/recorded-class/learn-recorded-courses"
   ],
   "teacher": [
+    "/uagent/moodle-ai-workbench/teacher",
+    "/uagent/moodle-ai-workbench/teacher/smart-grading",
     "/uagent/quick-start-for-teachers",
     "/uagent/quick-start/quick-start-for-teachers",
     "/uagent/teacher",

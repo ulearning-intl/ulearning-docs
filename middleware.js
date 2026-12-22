@@ -40,6 +40,10 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
 
+  const isTranslatedMoodleGradingGuide =
+    (locale === "en-US" || locale === "ar") &&
+    /^\/uagent\/moodle-ai-workbench\/teacher\/smart-grading(?:\.(?:en-US|ar))?\/?$/.test(pathname);
+
   const isEnglishURecordGuide =
     locale === "en-US" &&
     /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
@@ -60,6 +64,7 @@ export function middleware(req, event) {
     !isArabicUClassGuide &&
     !isEnglishUAgentGuide &&
     !isArabicUAgentGuide &&
+    !isTranslatedMoodleGradingGuide &&
     !isEnglishURecordGuide &&
     !isArabicURecordGuide
   ) {
