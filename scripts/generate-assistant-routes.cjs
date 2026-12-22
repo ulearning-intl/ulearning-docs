@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const { getDocumentRole } = require("../utils/document-role.cjs");
 
 const root = path.resolve(__dirname, "..");
 const sourceRoots = ["pages", "assistant-content"].map((name) => path.join(root, name));
@@ -9,20 +10,6 @@ const products = [...new Set(sourceRoots.flatMap((sourceRoot) =>
       .filter((entry) => entry.isDirectory()).map((entry) => entry.name)
     : []
 ))].sort();
-const directoryRoles = {
-  admin: "admin",
-  administrator: "admin",
-  student: "student",
-  teacher: "teacher",
-  reviewer: "supervisor",
-  supervisor: "supervisor",
-};
-const quickStartRoles = {
-  "quick-start-for-administrators": "admin",
-  "quick-start-for-students": "student",
-  "quick-start-for-teachers": "teacher",
-  "quick-start-for-supervisors": "supervisor",
-};
 const routes = { admin: new Set(), student: new Set(), teacher: new Set(), supervisor: new Set() };
 
 function collect(directory, sourceRoot) {
@@ -40,8 +27,7 @@ function collect(directory, sourceRoot) {
       .replace(/\.[a-z]{2}(?:-[a-z]{2})?\.mdx$/i, "")
       .replace(/\/index$/, "");
     const segments = route.split("/");
-    const role = directoryRoles[segments[1]] ||
-      (segments[1] === "quick-start" && quickStartRoles[segments[2]]);
+    const role = getDocumentRole(segments);
     if (role) routes[role].add("/" + route);
   }
 }

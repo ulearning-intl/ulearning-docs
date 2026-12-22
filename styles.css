@@ -1,5 +1,10 @@
 @tailwind utilities;
 
+.moodle-grading-scope-table :is(th, td):first-child {
+  width: 7em;
+  white-space: nowrap;
+}
+
 :root {
   --color-primary: #ea5947;
   --color-primary-hover: #d84a39;

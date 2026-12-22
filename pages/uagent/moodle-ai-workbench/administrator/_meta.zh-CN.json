@@ -1,0 +1,9 @@
+{
+  "index": {
+    "title": "管理员",
+    "display": "hidden"
+  },
+  "activate-workbench": "使用授权码开通 AI 工作台",
+  "user-authorization": "用户授权管理",
+  "resource-usage": "查看 AI 资源点消耗"
+}
