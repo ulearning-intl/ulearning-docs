@@ -40,16 +40,6 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
 
-  const partialLocale = ["zh-TW", "es-ES", "pt-PT"].includes(locale);
-  const pagePath = pathname.replace(/\/$/, "");
-  // Nextra also requests the locale-suffixed route during client navigation.
-  const matchesPage = (path) => pagePath === path || pagePath === `${path}.${locale}`;
-  const isTraditionalChineseTeacherStart =
-    locale === "zh-TW" && matchesPage("/uagent/quick-start/quick-start-for-teachers");
-  const isTranslatedMoodleGradingGuide =
-    (locale === "en-US" || locale === "ar" || partialLocale) &&
-    matchesPage("/uagent/moodle-ai-workbench/teacher/smart-grading");
-
   const isEnglishURecordGuide =
     locale === "en-US" &&
     /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
@@ -58,7 +48,7 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
 
-  const untranslatedGuide =
+  if (
     locale !== "zh-CN" &&
     /^\/(ulms|uclass|uagent|urecord)(\/|$)/.test(pathname) &&
     !isUClassStart &&
@@ -68,22 +58,30 @@ export function middleware(req, event) {
     !isArabicUClassGuide &&
     !isEnglishUAgentGuide &&
     !isArabicUAgentGuide &&
-    !isTraditionalChineseTeacherStart &&
-    !isTranslatedMoodleGradingGuide &&
     !isEnglishURecordGuide &&
-    !isArabicURecordGuide;
+    !isArabicURecordGuide
+  ) {
 
-  // Partially translated locales have no published documentation homepage.
-  if (untranslatedGuide || (partialLocale && (pagePath === "" || pagePath === "/index"))) {
     const url = req.nextUrl.clone();
     url.locale = "zh-CN";
 
     if (req.headers.has("x-nextjs-data")) {
+      const redirectTarget = new URL(url.toString());
+      const forwardedHost = req.headers.get("x-forwarded-host")?.split(",")[0].trim();
+      const host = forwardedHost || req.headers.get("host") || redirectTarget.host;
+      const forwardedProtocol = req.headers.get("x-forwarded-proto")?.split(",")[0].trim();
+      const protocol = forwardedProtocol || req.nextUrl.protocol.replace(/:$/, "");
+      const publicTarget = new URL(
+        `${redirectTarget.pathname}${redirectTarget.search}${redirectTarget.hash}`,
+        `${protocol}://${host}`
+      );
       return NextResponse.json(
         {},
         {
           headers: {
-            "x-nextjs-redirect": url.toString(),
+            // Use the public origin so Next does not prepend the current locale
+            // a second time during client-side navigation.
+            "x-nextjs-redirect": publicTarget.toString(),
           },
         }
       );
