@@ -6,14 +6,13 @@
 /** @type {Readonly<Record<Locale, string>>} */
 export const languageMap = {
   "en-US": "English",
-  "es-ES": "Español",
-  "pt-PT": "Português (Portugal)",
+  // "es-ES": "Español",
   "fr-FR": "Français",
   // "id-ID": "Bahasa Indonesia",
   // "th-TH": "ไทย",
   "ar": "العربية",
   "zh-CN": "简体中文",
-  "zh-TW": "繁體中文",
+  // "zh-TW": "繁體中文",
   // "ja": "日本語",
   // "ko": "한국어",
   // "ru": "Русский",
