@@ -14,6 +14,10 @@ export function middleware(req, event) {
     return NextResponse.next();
   }
 
+  const partialLocale = ["zh-TW", "es-ES", "pt-PT"].includes(locale);
+  const pagePath = pathname.replace(/\/$/, "");
+  const isPartialLocaleHomepage = partialLocale && (pagePath === "" || pagePath === "/index");
+
   const isUClassStart = /^\/uclass\/start\/?$/.test(pathname);
 
   const isEnglishUlmsGuide =
@@ -48,7 +52,7 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
 
-  if (
+  const isUntranslatedProductPage =
     locale !== "zh-CN" &&
     /^\/(ulms|uclass|uagent|urecord)(\/|$)/.test(pathname) &&
     !isUClassStart &&
@@ -59,8 +63,9 @@ export function middleware(req, event) {
     !isEnglishUAgentGuide &&
     !isArabicUAgentGuide &&
     !isEnglishURecordGuide &&
-    !isArabicURecordGuide
-  ) {
+    !isArabicURecordGuide;
+
+  if (isPartialLocaleHomepage || isUntranslatedProductPage) {
 
     const url = req.nextUrl.clone();
     url.locale = "zh-CN";
