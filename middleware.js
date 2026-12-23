@@ -40,9 +40,12 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
 
+  const gradingOnlyLocale = ["zh-TW", "es-ES", "pt-PT"].includes(locale);
+  const gradingPath = "/uagent/moodle-ai-workbench/teacher/smart-grading";
+  const pagePath = pathname.replace(/\/$/, "");
   const isTranslatedMoodleGradingGuide =
-    (locale === "en-US" || locale === "ar") &&
-    /^\/uagent\/moodle-ai-workbench\/teacher\/smart-grading(?:\.(?:en-US|ar))?\/?$/.test(pathname);
+    (locale === "en-US" || locale === "ar" || gradingOnlyLocale) &&
+    (pagePath === gradingPath || pagePath === `${gradingPath}.${locale}`);
 
   const isEnglishURecordGuide =
     locale === "en-US" &&
@@ -52,9 +55,7 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/urecord\/(?:overview|quick-start|teacher|student|supervisor|administrator)(?:\/|$)/.test(pathname);
 
-  // Redirect untranslated product guides to Chinese.
-  // Keep English and Arabic access for translated product sections.
-  if (
+  const untranslatedGuide =
     locale !== "zh-CN" &&
     /^\/(ulms|uclass|uagent|urecord)(\/|$)/.test(pathname) &&
     !isUClassStart &&
@@ -66,8 +67,10 @@ export function middleware(req, event) {
     !isArabicUAgentGuide &&
     !isTranslatedMoodleGradingGuide &&
     !isEnglishURecordGuide &&
-    !isArabicURecordGuide
-  ) {
+    !isArabicURecordGuide;
+
+  // These locales have a grading manual but no published documentation homepage.
+  if (untranslatedGuide || (gradingOnlyLocale && (pagePath === "" || pagePath === "/index"))) {
     const url = req.nextUrl.clone();
     url.locale = "zh-CN";
 
