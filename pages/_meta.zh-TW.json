@@ -14,8 +14,13 @@
     "type": "page",
     "href": "/uagent/quick-start/quick-start-for-teachers"
   },
+  "urecord": {
+    "title": "uRecord",
+    "type": "page",
+    "display": "hidden"
+  },
   "index": {
-    "title": "介绍",
+    "title": "介紹",
     "type": "page",
     "display": "hidden"
   }

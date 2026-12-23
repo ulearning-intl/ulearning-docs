@@ -1,0 +1,6 @@
+{
+  "quick-start": "快速入門",
+  "moodle-ai-workbench": "Moodle AI 工作台",
+  "teacher": { "title": "教師", "display": "hidden" },
+  "administrator": { "title": "管理員", "display": "hidden" }
+}
