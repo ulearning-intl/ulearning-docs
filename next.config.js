@@ -18,13 +18,14 @@ const pagesDirectory = path.join(__dirname, "pages");
 
 const locales = [
   "en-US",
-  // "es-ES",
+  "es-ES",
+  "pt-PT",
   "fr-FR",
   // "id-ID",
   // "th-TH",
   "ar",
   "zh-CN",
-  // "zh-TW",
+  "zh-TW",
   // "ja",
   // "ko",
   // "ru",

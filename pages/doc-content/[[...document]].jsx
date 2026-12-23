@@ -65,7 +65,7 @@ export default function DocumentContent({ documentPath }) {
   if (!documentComponents.has(documentPath)) {
     documentComponents.set(documentPath, lazy(async () => {
       const { DocumentBody, documentOptions } = await import(
-        /* webpackInclude: /\.(en-US|fr-FR|ar|zh-CN)\.mdx$/ */
+        /* webpackInclude: /\.(en-US|fr-FR|ar|zh-CN|zh-TW|es-ES|pt-PT)\.mdx$/ */
         `../${documentPath}.mdx`
       );
       return { default: () => <CompiledDocument Body={DocumentBody} options={documentOptions} /> };
