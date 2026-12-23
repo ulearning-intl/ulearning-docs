@@ -40,12 +40,15 @@ export function middleware(req, event) {
     locale === "ar" &&
     /^\/uagent\/(?:quick-start|teacher|administrator)(?:\/|$)/.test(pathname);
 
-  const gradingOnlyLocale = ["zh-TW", "es-ES", "pt-PT"].includes(locale);
-  const gradingPath = "/uagent/moodle-ai-workbench/teacher/smart-grading";
+  const partialLocale = ["zh-TW", "es-ES", "pt-PT"].includes(locale);
   const pagePath = pathname.replace(/\/$/, "");
+  // Nextra also requests the locale-suffixed route during client navigation.
+  const matchesPage = (path) => pagePath === path || pagePath === `${path}.${locale}`;
+  const isTraditionalChineseTeacherStart =
+    locale === "zh-TW" && matchesPage("/uagent/quick-start/quick-start-for-teachers");
   const isTranslatedMoodleGradingGuide =
-    (locale === "en-US" || locale === "ar" || gradingOnlyLocale) &&
-    (pagePath === gradingPath || pagePath === `${gradingPath}.${locale}`);
+    (locale === "en-US" || locale === "ar" || partialLocale) &&
+    matchesPage("/uagent/moodle-ai-workbench/teacher/smart-grading");
 
   const isEnglishURecordGuide =
     locale === "en-US" &&
@@ -65,12 +68,13 @@ export function middleware(req, event) {
     !isArabicUClassGuide &&
     !isEnglishUAgentGuide &&
     !isArabicUAgentGuide &&
+    !isTraditionalChineseTeacherStart &&
     !isTranslatedMoodleGradingGuide &&
     !isEnglishURecordGuide &&
     !isArabicURecordGuide;
 
-  // These locales have a grading manual but no published documentation homepage.
-  if (untranslatedGuide || (gradingOnlyLocale && (pagePath === "" || pagePath === "/index"))) {
+  // Partially translated locales have no published documentation homepage.
+  if (untranslatedGuide || (partialLocale && (pagePath === "" || pagePath === "/index"))) {
     const url = req.nextUrl.clone();
     url.locale = "zh-CN";
 
